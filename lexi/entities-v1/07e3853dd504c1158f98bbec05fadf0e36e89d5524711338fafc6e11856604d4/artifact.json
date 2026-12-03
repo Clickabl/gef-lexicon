@@ -1,0 +1,30 @@
+{
+  "contract": "gef-entity-registry-manifest-v1",
+  "sqlite_schema_version": 2,
+  "registry_revision": 35,
+  "source_sha256": "0a9ada6b83d84f936b20f132d63c7fd94d199fc7f7470e589c68d8ab05d3cf9c",
+  "package_sha256": "07e3853dd504c1158f98bbec05fadf0e36e89d5524711338fafc6e11856604d4",
+  "registry": {
+    "path": "07e3853dd504c1158f98bbec05fadf0e36e89d5524711338fafc6e11856604d4/registry.json",
+    "sha256": "a054592b27ea0d828e13b0a05ec91678e4d6aed256eba5c8a5e085e3fa3d06be",
+    "bytes": 257587
+  },
+  "sources": {
+    "path": "07e3853dd504c1158f98bbec05fadf0e36e89d5524711338fafc6e11856604d4/sources.json",
+    "sha256": "78e300b33a3390d8c1e8d0d6a7f68f3b467ac556afba121166d65a4b3a2a7a77",
+    "bytes": 21826
+  },
+  "sqlite": {
+    "path": "07e3853dd504c1158f98bbec05fadf0e36e89d5524711338fafc6e11856604d4/entities.sqlite",
+    "sha256": "06eb3a4b1d7f1c0e9013cc7c69fc8fefb7f66d54260fed8e010601d6caadab89",
+    "bytes": 950272
+  },
+  "counts": {
+    "entities": 260,
+    "labels": 338,
+    "biographies": 0,
+    "redirects": 0,
+    "sources": 81,
+    "relationships": 0
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "contract": "gef-entity-registry-v1",
-  "revision": 34,
+  "revision": 35,
   "entities": [
     {
       "entity_type": "person",
@@ -13091,6 +13091,804 @@
       "review_state": "candidate",
       "created_at": "2026-11-18T11:05:05.339Z",
       "updated_at": "2026-11-18T11:05:05.339Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "United Kingdom",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "United Kingdom",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q145_united_kingdom"
+          ],
+          "label_id": "lbl_f5af7f5f-618f-491b-abe8-6349c0a13de7",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q145"
+        ],
+        "iso_3166_1_alpha_2": [
+          "GB"
+        ],
+        "browse": [
+          "place:united-kingdom"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q145_united_kingdom"
+      ],
+      "entity_id": "ent_ba3e63c7-26eb-410e-8a3f-7e8ec102d1e5",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Brazil",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Brazil",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q155_brazil"
+          ],
+          "label_id": "lbl_1885029a-4c64-4c00-89f9-5626f64fac5a",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q155"
+        ],
+        "iso_3166_1_alpha_2": [
+          "BR"
+        ],
+        "browse": [
+          "place:brazil"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q155_brazil"
+      ],
+      "entity_id": "ent_992d0fd1-dd58-4ae2-8785-35960a5b8322",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Canada",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Canada",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q16_canada"
+          ],
+          "label_id": "lbl_254e395d-a89a-40ea-b4d8-6d90d4e804e6",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q16"
+        ],
+        "iso_3166_1_alpha_2": [
+          "CA"
+        ],
+        "browse": [
+          "place:canada"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q16_canada"
+      ],
+      "entity_id": "ent_90ef99df-b317-4ae1-9dc6-3b7bd35d32e4",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Russia",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Russia",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q159_russia"
+          ],
+          "label_id": "lbl_827ded92-a850-4133-971f-3861994ada6f",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q159"
+        ],
+        "iso_3166_1_alpha_2": [
+          "RU"
+        ],
+        "browse": [
+          "place:russia"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q159_russia"
+      ],
+      "entity_id": "ent_7d9f59d1-2d45-44e7-a6a5-3a43cc9290a5",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Italy",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Italy",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q38_italy"
+          ],
+          "label_id": "lbl_4cb2abbc-0f6d-427a-96ed-40a41f5a6ee6",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q38"
+        ],
+        "iso_3166_1_alpha_2": [
+          "IT"
+        ],
+        "browse": [
+          "place:italy"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q38_italy"
+      ],
+      "entity_id": "ent_a0ffae07-633c-4c8e-acc5-c776d9c714d5",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Portugal",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Portugal",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q45_portugal"
+          ],
+          "label_id": "lbl_94fa044a-4998-4806-8c82-c1b40ffafd04",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q45"
+        ],
+        "iso_3166_1_alpha_2": [
+          "PT"
+        ],
+        "browse": [
+          "place:portugal"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q45_portugal"
+      ],
+      "entity_id": "ent_e4413d51-a0a5-40ac-813d-4b426ddc0975",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Ireland",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Ireland",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q27_ireland"
+          ],
+          "label_id": "lbl_0dbee4fa-a7bf-456d-b008-e348b8fe6051",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q27"
+        ],
+        "iso_3166_1_alpha_2": [
+          "IE"
+        ],
+        "browse": [
+          "place:ireland"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q27_ireland"
+      ],
+      "entity_id": "ent_8780cf73-8555-4e99-925f-71ebc1093c3e",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Netherlands",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Netherlands",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q29999_netherlands"
+          ],
+          "label_id": "lbl_bde1bb7d-7e0d-4297-966b-a45642862e91",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q29999"
+        ],
+        "iso_3166_1_alpha_2": [
+          "NL"
+        ],
+        "browse": [
+          "place:netherlands"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q29999_netherlands"
+      ],
+      "entity_id": "ent_d4b13d3d-f4cd-493b-b937-0b23fc6fd3f2",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Austria",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Austria",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q40_austria"
+          ],
+          "label_id": "lbl_0caf9d3d-76cb-4575-bdfd-2d4d4730d0fc",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q40"
+        ],
+        "iso_3166_1_alpha_2": [
+          "AT"
+        ],
+        "browse": [
+          "place:austria"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q40_austria"
+      ],
+      "entity_id": "ent_91f9feea-d9ce-40ad-aaee-604c832da80f",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Poland",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Poland",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q36_poland"
+          ],
+          "label_id": "lbl_14562d25-390b-4777-a296-b2a2c195f914",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q36"
+        ],
+        "iso_3166_1_alpha_2": [
+          "PL"
+        ],
+        "browse": [
+          "place:poland"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q36_poland"
+      ],
+      "entity_id": "ent_6d3826ca-68a1-46eb-850c-4bbf2b171a11",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Australia",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Australia",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q408_australia"
+          ],
+          "label_id": "lbl_a57401f6-6d17-441a-9c63-dea2d74855ea",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q408"
+        ],
+        "iso_3166_1_alpha_2": [
+          "AU"
+        ],
+        "browse": [
+          "place:australia"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q408_australia"
+      ],
+      "entity_id": "ent_858fae91-375f-4a22-9bb1-18754c11c483",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Georgia",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Georgia",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q230_georgia"
+          ],
+          "label_id": "lbl_d2642e70-8e23-4880-8e4a-0000f8230772",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q230"
+        ],
+        "iso_3166_1_alpha_2": [
+          "GE"
+        ],
+        "browse": [
+          "place:georgia"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q230_georgia"
+      ],
+      "entity_id": "ent_0e07843a-d985-4f63-9ffb-55b40b54ebbb",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Uruguay",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Uruguay",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q77_uruguay"
+          ],
+          "label_id": "lbl_a0ca4730-289d-4758-b620-a7e0c9945580",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q77"
+        ],
+        "iso_3166_1_alpha_2": [
+          "UY"
+        ],
+        "browse": [
+          "place:uruguay"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q77_uruguay"
+      ],
+      "entity_id": "ent_c230f520-6db4-4d8c-b14e-d53a10dbe842",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Argentina",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Argentina",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q414_argentina"
+          ],
+          "label_id": "lbl_1f190a44-2506-4979-a84a-7df5c5da44d1",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q414"
+        ],
+        "iso_3166_1_alpha_2": [
+          "AR"
+        ],
+        "browse": [
+          "place:argentina"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q414_argentina"
+      ],
+      "entity_id": "ent_7d0f8d5f-0acc-47f9-9376-ba58d999ed85",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Philippines",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Philippines",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q928_philippines"
+          ],
+          "label_id": "lbl_d1b09fa7-8284-4d72-a143-ccca2bb5fd38",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q928"
+        ],
+        "iso_3166_1_alpha_2": [
+          "PH"
+        ],
+        "browse": [
+          "place:philippines"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q928_philippines"
+      ],
+      "entity_id": "ent_49c60e49-24e5-40cb-b204-ba7afc0f36f2",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Denmark",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Denmark",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q35_denmark"
+          ],
+          "label_id": "lbl_e93b89b3-e472-492b-a7a6-1e634509c34b",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q35"
+        ],
+        "iso_3166_1_alpha_2": [
+          "DK"
+        ],
+        "browse": [
+          "place:denmark"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q35_denmark"
+      ],
+      "entity_id": "ent_83ec9e03-c2eb-48e4-a3de-6648c1b86f29",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Switzerland",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Switzerland",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q39_switzerland"
+          ],
+          "label_id": "lbl_d26d100c-f0b3-4e0b-8a52-de4dd238df11",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q39"
+        ],
+        "iso_3166_1_alpha_2": [
+          "CH"
+        ],
+        "browse": [
+          "place:switzerland"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q39_switzerland"
+      ],
+      "entity_id": "ent_be5695e4-019c-4c90-b812-7622c4e2b605",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Belgium",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Belgium",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q31_belgium"
+          ],
+          "label_id": "lbl_fa3f2649-f8de-411c-bf6f-186cbe3c0ff0",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q31"
+        ],
+        "iso_3166_1_alpha_2": [
+          "BE"
+        ],
+        "browse": [
+          "place:belgium"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q31_belgium"
+      ],
+      "entity_id": "ent_1f225de8-805a-40ad-9c77-3ba9ed5c77d3",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Saudi Arabia",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Saudi Arabia",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q851_saudi_arabia"
+          ],
+          "label_id": "lbl_90dbfb8e-26f0-461b-9d65-687ddc611e8f",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q851"
+        ],
+        "iso_3166_1_alpha_2": [
+          "SA"
+        ],
+        "browse": [
+          "place:saudi-arabia"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q851_saudi_arabia"
+      ],
+      "entity_id": "ent_a5bbc5fd-a274-4a5b-a441-9ea565656beb",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Sweden",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Sweden",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q34_sweden"
+          ],
+          "label_id": "lbl_3f6b9781-bf81-40e1-b897-5f39a599a95e",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q34"
+        ],
+        "iso_3166_1_alpha_2": [
+          "SE"
+        ],
+        "browse": [
+          "place:sweden"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q34_sweden"
+      ],
+      "entity_id": "ent_72fd7775-3608-4110-b71a-89cef7bb55a4",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
+    },
+    {
+      "entity_type": "country",
+      "canonical_name": "Sri Lanka",
+      "canonical_name_language_tag": "en",
+      "names": [
+        {
+          "text": "Sri Lanka",
+          "language_tag": "en",
+          "name_type": "canonical",
+          "translation_state": "source",
+          "source_refs": [
+            "src_wikidata_q854_sri_lanka"
+          ],
+          "label_id": "lbl_f53f1c38-cf40-4dff-ba5f-f749cee2d6b2",
+          "review_state": "candidate"
+        }
+      ],
+      "biographies": [],
+      "external_ids": {
+        "wikidata": [
+          "Q854"
+        ],
+        "iso_3166_1_alpha_2": [
+          "LK"
+        ],
+        "browse": [
+          "place:sri-lanka"
+        ]
+      },
+      "legacy_ids": [],
+      "source_refs": [
+        "src_wikidata_q854_sri_lanka"
+      ],
+      "entity_id": "ent_6e7cdece-399e-4dbf-bdef-ad81d2b392fa",
+      "review_state": "candidate",
+      "created_at": "2026-12-03T23:04:07.569Z",
+      "updated_at": "2026-12-03T23:04:07.569Z"
     }
   ],
   "redirects": []
